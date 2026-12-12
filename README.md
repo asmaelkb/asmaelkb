@@ -6,9 +6,6 @@ Je suis une ingénieure DevOps & Cloud junior passionnée par l’automatisation
 🌍 N'hésitez pas à me contacter par mail (elkanbi.asmae@gmail.com) ou sur LinkedIn.
 
 
-<br><br><br><br>
-
-
 **EN 🇬🇧**
 
 I am a junior DevOps & Cloud Engineer passionate about automation, CI/CD, cloud infrastructure, and Kubernetes. I enjoy building reliable systems and improving the way teams deliver software.
